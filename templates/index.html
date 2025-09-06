@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Admission Eligibility Form</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        margin: 0;
+        padding: 20px;
+    }
+    form {
+        max-width: 700px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+    }
+    fieldset {
+        border: 1px solid #ccc;
+        margin-bottom: 25px;
+        border-radius: 6px;
+        padding: 20px;
+    }
+    legend {
+        font-weight: bold;
+        font-size: 1.2em;
+        padding: 0 10px;
+        color: #222;
+    }
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+        color: #555;
+    }
+    .subject-group {
+        display: flex;
+        gap: 10px;
+        margin-top: 8px;
+        align-items: center;
+    }
+    .subject-group input[type="text"] {
+        flex: 3;
+        padding: 8px 10px;
+        font-size: 16px;
+        border-radius: 4px;
+        border: 1px solid #aaa;
+        text-transform: uppercase;
+    }
+    .subject-group input[type="text"].grade {
+        flex: 1;
+        text-align: center;
+    }
+    .subject-group input[type="number"] {
+        flex: 1;
+        padding: 8px 10px;
+        font-size: 16px;
+        border-radius: 4px;
+        border: 1px solid #aaa;
+    }
+    .instructions {
+        font-size: 0.9em;
+        color: #666;
+        margin-top: 4px;
+    }
+    button[type="submit"] {
+        width: 100%;
+        padding: 14px;
+        background-color: #4CAF50;
+        border: none;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+    button[type="submit"]:hover {
+        background-color: #45a049;
+    }
+    select {
+        width: 100%;
+        padding: 8px 10px;
+        font-size: 16px;
+        border-radius: 4px;
+        border: 1px solid #aaa;
+        margin-top: 8px;
+        text-transform: none;
+    }
+    .error-message {
+        color: red;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+</style>
+<script>
+  function validateForm() {
+    function toUpper(str) {
+      return str.trim().toUpperCase();
+    }
+
+    // Check WAEC subjects for Mathematics and English
+    const waecSubjects = [];
+    for (let i = 1; i <= 5; i++) {
+      const subj = document.forms["admissionForm"]["waec_subject_" + i].value;
+      if (subj) waecSubjects.push(toUpper(subj));
+    }
+    if (!waecSubjects.includes("MATHEMATICS")) {
+      alert("Mathematics is required in WAEC/NECO results.");
+      return false;
+    }
+    if (!waecSubjects.includes("ENGLISH")) {
+      alert("English is required in WAEC/NECO results.");
+      return false;
+    }
+
+    // Check JAMB subjects for English
+    const jambSubjects = [];
+    for (let i = 1; i <= 4; i++) {
+      const subj = document.forms["admissionForm"]["jamb_subject_" + i].value;
+      if (subj) jambSubjects.push(toUpper(subj));
+    }
+    if (!jambSubjects.includes("ENGLISH")) {
+      alert("English is required in JAMB results.");
+      return false;
+    }
+
+    return true;
+  }
+</script>
+</head>
+<body>
+<form name="admissionForm" method="post" action="/" onsubmit="return validateForm()">
+    <h1>Admission Eligibility Form</h1>
+
+    {% if error %}
+      <div class="error-message">{{ error }}</div>
+    {% endif %}
+
+    <fieldset>
+        <legend>WAEC/NECO Results Input</legend>
+        <p class="instructions">Enter subject names and LASU letter grades (A1, B2, B3, C4, C5, C6, D7, E8, F9).</p>
+
+        <div class="subject-group">
+            <input type="text" name="waec_subject_1" placeholder="Subject Name" required />
+            <input type="text" name="waec_grade_1" maxlength="2" class="grade" placeholder="Grade" pattern="A1|B2|B3|C4|C5|C6|D7|E8|F9" title="Grade must be A1, B2, B3, C4, C5, C6, D7, E8, or F9" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="waec_subject_2" placeholder="Subject Name" required />
+            <input type="text" name="waec_grade_2" maxlength="2" class="grade" placeholder="Grade" pattern="A1|B2|B3|C4|C5|C6|D7|E8|F9" title="Grade must be A1, B2, B3, C4, C5, C6, D7, E8, or F9" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="waec_subject_3" placeholder="Subject Name" required />
+            <input type="text" name="waec_grade_3" maxlength="2" class="grade" placeholder="Grade" pattern="A1|B2|B3|C4|C5|C6|D7|E8|F9" title="Grade must be A1, B2, B3, C4, C5, C6, D7, E8, or F9" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="waec_subject_4" placeholder="Subject Name" required />
+            <input type="text" name="waec_grade_4" maxlength="2" class="grade" placeholder="Grade" pattern="A1|B2|B3|C4|C5|C6|D7|E8|F9" title="Grade must be A1, B2, B3, C4, C5, C6, D7, E8, or F9" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="waec_subject_5" placeholder="Subject Name" required />
+            <input type="text" name="waec_grade_5" maxlength="2" class="grade" placeholder="Grade" pattern="A1|B2|B3|C4|C5|C6|D7|E8|F9" title="Grade must be A1, B2, B3, C4, C5, C6, D7, E8, or F9" required />
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>JAMB Results Input</legend>
+        <p class="instructions">Enter subject names and numeric scores (0-100). Four subjects required.</p>
+
+        <div class="subject-group">
+            <input type="text" name="jamb_subject_1" placeholder="Subject Name" required />
+            <input type="number" name="jamb_score_1" min="0" max="100" placeholder="Score" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="jamb_subject_2" placeholder="Subject Name" required />
+            <input type="number" name="jamb_score_2" min="0" max="100" placeholder="Score" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="jamb_subject_3" placeholder="Subject Name" required />
+            <input type="number" name="jamb_score_3" min="0" max="100" placeholder="Score" required />
+        </div>
+        <div class="subject-group">
+            <input type="text" name="jamb_subject_4" placeholder="Subject Name" required />
+            <input type="number" name="jamb_score_4" min="0" max="100" placeholder="Score" required />
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Prospective Course</legend>
+        <label for="course">Course Name</label>
+        <select id="course" name="course" required>
+            <option value="" disabled selected>Select a course</option>
+            {% for course in courses %}
+                <option value="{{ course }}">{{ course }}</option>
+            {% endfor %}
+        </select>
+    </fieldset>
+
+    <button type="submit">Submit for Eligibility Check</button>
+</form>
+</body>
+</html>

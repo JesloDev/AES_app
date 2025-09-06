@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Admission Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            margin: 0;
+            padding: 40px 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            padding: 30px 40px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-top: 0;
+            color: #004d00;
+            font-size: 1.8em;
+            text-align: center;
+        }
+        p {
+            font-size: 1.1em;
+            margin: 10px 0;
+        }
+        .eligible {
+            color: green;
+            font-weight: bold;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 25px;
+        }
+        .not-eligible {
+            color: #b30000;
+            font-weight: bold;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 25px;
+        }
+        h3 {
+            margin-top: 30px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 6px;
+            color: #004d00;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 30px;
+            margin-top: 15px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 30px;
+            text-align: center;
+            width: 100%;
+            padding: 12px 0;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        a:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Admission Result for {{ course }}</h1>
+
+        <p><strong>LASU Cutoff Mark:</strong> {{ result.cutoff }}</p>
+        <p><strong>JAMB Aggregate Score:</strong> {{ result.jamb_aggregate }}</p>
+        <p><strong>LASU Screening Aggregate:</strong> {{ result.candidate_score }}%</p>
+
+        {% if result.jamb_aggregate < 195 %}
+            <p class="not-eligible">
+                Unfortunately, your JAMB score ({{ result.jamb_aggregate }}) is below the minimum LASU admission cutoff mark of 195.
+                You are not eligible for admission to Lagos State University for this session.
+            </p>
+        {% else %}
+            {% if result.eligibility %}
+                <p class="eligible">Congratulations! You are eligible for admission to {{ course }}.</p>
+                <p><strong>Estimated Probability of Admission:</strong> {{ result.probability }}%</p>
+            {% else %}
+                <p class="not-eligible">Unfortunately, you are not eligible for the selected course {{ course }}.</p>
+                <p><strong>Estimated Probability of Admission:</strong> {{ result.probability }}%</p>
+
+                <h3>Suggested Courses You May Apply For:</h3>
+                {% if result.suggestions %}
+                    <ul>
+                        {% for suggestion in result.suggestions %}
+                            <li>{{ suggestion }}</li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p>No alternative courses found within your area of interest.</p>
+                {% endif %}
+            {% endif %}
+        {% endif %}
+
+        <a href="/">Check Another Course</a>
+    </div>
+</body>
+</html>

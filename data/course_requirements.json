@@ -1,0 +1,372 @@
+{
+  "Science": {
+    "Aerospace Engineering": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Agricultural Economics and Farm Management": {
+      "required_subjects": ["English", "Mathematics", "Economics"],
+      "minimum_grade": "C6"
+    },
+    "Agricultural Extension and Rural Development": {
+      "required_subjects": ["English", "Biology", "Agricultural Science"],
+      "minimum_grade": "C6"
+    },
+    "Animal Science": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Biochemistry": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Biology Education": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Botany": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Chemical Engineering": {
+      "required_subjects": ["English", "Mathematics", "Physics", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Chemistry": {
+      "required_subjects": ["English", "Chemistry", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Chemistry Education": {
+      "required_subjects": ["English", "Chemistry", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Civil Engineering": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Computer Science": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Computer Science Education": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Crop Production": {
+      "required_subjects": ["English", "Biology", "Agricultural Science"],
+      "minimum_grade": "C6"
+    },
+    "Dentistry": {
+      "required_subjects": ["English", "Biology", "Chemistry", "Physics", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Electronics and Computer Engineering": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Environmental Management": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Fisheries and Aquatic Biology": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Geography and Planning": {
+      "required_subjects": ["English", "Geography", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Geography Education": {
+      "required_subjects": ["English", "Geography", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Health Education": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Industrial Design": {
+      "required_subjects": ["English", "Mathematics", "Fine Arts"],
+      "minimum_grade": "C6"
+    },
+    "Industrial Engineering and Production": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Library and Information Science": {
+      "required_subjects": ["English", "Literature", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Mechanical Engineering": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Medical Laboratory Science": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Medicine and Surgery": {
+      "required_subjects": ["English", "Biology", "Chemistry", "Physics", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Microbiology": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Nursing": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Pharmacology": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Pharmacy": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Physics": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Physics Education": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Physiology": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Physiotherapy": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Quantity Surveying": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Radiography and Radiation Service": {
+      "required_subjects": ["English", "Physics", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Science Laboratory Technology": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    },
+    "Survey and Geo-Informatics": {
+      "required_subjects": ["English", "Mathematics", "Physics"],
+      "minimum_grade": "C6"
+    },
+    "Transport Management and Operations": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Urban and Regional Planning": {
+      "required_subjects": ["English", "Geography", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Zoology": {
+      "required_subjects": ["English", "Biology", "Chemistry"],
+      "minimum_grade": "C6"
+    }
+  },
+  "Arts": {
+    "Arabic": {
+      "required_subjects": ["English", "Arabic"],
+      "minimum_grade": "C6"
+    },
+    "Arabic Education": {
+      "required_subjects": ["English", "Arabic"],
+      "minimum_grade": "C6"
+    },
+    "Christian Religious Studies": {
+      "required_subjects": ["English", "Christian Religious Studies"],
+      "minimum_grade": "C6"
+    },
+    "Christian Religious Studies Education": {
+      "required_subjects": ["English", "Christian Religious Studies"],
+      "minimum_grade": "C6"
+    },
+    "Early Childhood Education": {
+      "required_subjects": ["English", "Biology"],
+      "minimum_grade": "C6"
+    },
+    "Educational Management": {
+      "required_subjects": ["English", "Social Studies"],
+      "minimum_grade": "C6"
+    },
+    "Educational Technology": {
+      "required_subjects": ["English", "Computer Studies"],
+      "minimum_grade": "C6"
+    },
+    "English Education": {
+      "required_subjects": ["English", "Literature in English"],
+      "minimum_grade": "C6"
+    },
+    "English Language": {
+      "required_subjects": ["English", "Literature in English"],
+      "minimum_grade": "C6"
+    },
+    "Fine Arts": {
+      "required_subjects": ["English", "Fine Arts"],
+      "minimum_grade": "C6"
+    },
+    "French": {
+      "required_subjects": ["English", "French"],
+      "minimum_grade": "C6"
+    },
+    "French Language Education": {
+      "required_subjects": ["English", "French"],
+      "minimum_grade": "C6"
+    },
+    "Guidance and Counselling": {
+      "required_subjects": ["English", "Psychology"],
+      "minimum_grade": "C6"
+    },
+    "History and International Studies": {
+      "required_subjects": ["English", "History"],
+      "minimum_grade": "C6"
+    },
+    "History Education": {
+      "required_subjects": ["English", "History"],
+      "minimum_grade": "C6"
+    },
+    "Islamic and Common Law": {
+      "required_subjects": ["English", "Islamic Studies"],
+      "minimum_grade": "C6"
+    },
+    "Islamic Religious Studies": {
+      "required_subjects": ["English", "Islamic Studies"],
+      "minimum_grade": "C6"
+    },
+    "Islamic Religious Studies Education": {
+      "required_subjects": ["English", "Islamic Studies"],
+      "minimum_grade": "C6"
+    },
+    "Linguistics": {
+      "required_subjects": ["English", "Literature in English"],
+      "minimum_grade": "C6"
+    },
+    "Music": {
+      "required_subjects": ["English", "Music"],
+      "minimum_grade": "C6"
+    },
+    "Peace Studies": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Philosophy": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Physical and Health Education": {
+      "required_subjects": ["English", "Biology"],
+      "minimum_grade": "C6"
+    },
+    "Political Science": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Political Science Education": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Portuguese / English": {
+      "required_subjects": ["English", "Portuguese"],
+      "minimum_grade": "C6"
+    },
+    "Psychology": {
+      "required_subjects": ["English", "Biology"],
+      "minimum_grade": "C6"
+    },
+    "Sociology": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Special Education": {
+      "required_subjects": ["English"],
+      "minimum_grade": "C6"
+    },
+    "Theatre and Film Arts": {
+      "required_subjects": ["English", "Fine Arts"],
+      "minimum_grade": "C6"
+    },
+    "Yoruba": {
+      "required_subjects": ["English", "Yoruba"],
+      "minimum_grade": "C6"
+    },
+    "Yoruba Education": {
+      "required_subjects": ["English", "Yoruba"],
+      "minimum_grade": "C6"
+    }
+  },
+  "Commerce": {
+    "Accounting": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Accounting Education": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Architecture": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Banking and Finance": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Business Administration": {
+      "required_subjects": ["English", "Mathematics", "Economics"],
+      "minimum_grade": "C6"
+    },
+    "Business Education": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Economics": {
+      "required_subjects": ["English", "Mathematics", "Economics"],
+      "minimum_grade": "C6"
+    },
+    "Economics Education": {
+      "required_subjects": ["English", "Mathematics", "Economics"],
+      "minimum_grade": "C6"
+    },
+    "Industrial Relations and Personnel Management": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Insurance": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Local Government Development and Administration": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Logistics and Supply Chain Management": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Marketing": {
+      "required_subjects": ["English", "Economics"],
+      "minimum_grade": "C6"
+    },
+    "Mass Communication": {
+      "required_subjects": ["English", "Literature in English"],
+      "minimum_grade": "C6"
+    },
+    "Project Management Technology": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    },
+    "Public Administration": {
+      "required_subjects": ["English", "Government"],
+      "minimum_grade": "C6"
+    },
+    "Taxation": {
+      "required_subjects": ["English", "Mathematics"],
+      "minimum_grade": "C6"
+    }
+  }
+}
